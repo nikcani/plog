@@ -1,13 +1,9 @@
 name: run-tests
 
+# No path filter: Renovate automerges only after a check passes, and a PR
+# that changes no filtered path (e.g. a workflow digest bump) got no check.
 on:
   push:
-    paths:
-      - '**.php'
-      - '.github/workflows/run-tests.yml'
-      - 'phpunit.xml.dist'
-      - 'composer.json'
-      - 'composer.lock'
 
 jobs:
   test:
